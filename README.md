@@ -28,6 +28,24 @@ AI CRM is a CRM application for Healthcare Professionals (HCPs) built using Fast
 - Axios
 - Redux Toolkit
 
+### Project Structure
+AI-CRM-HCP
+│
+├── backend
+│   ├── main.py
+│   ├── requirements.txt
+│   ├── database/
+│   ├── models/
+│   └── ...
+│
+├── frontend
+│   ├── src/
+│   ├── package.json
+│   └── ...
+│
+├── README.md
+└── .gitignore
+
 ## Installation
 
 ### Backend
@@ -59,3 +77,26 @@ npm run dev
 - AI Summary Generation
 - AI Follow-up Recommendation
 - Healthcare Interaction Management
+
+## Environment Variables
+
+Create a `.env` file inside the `backend` folder and add the following:
+
+```env
+DATABASE_URL=your_mysql_database_url
+GROQ_API_KEY=your_groq_api_key
+```
+
+## Demo Flow
+
+1. Add Healthcare Professional
+2. Record doctor interaction
+3. Generate AI summary
+4. Generate AI follow-up recommendation
+
+Example:
+
+Doctor: Dr Rajesh Sharma
+Specialization: Cardiologist
+Hospital: Apollo Hospital
+Location: Delhi
